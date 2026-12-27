@@ -3,7 +3,7 @@
 
 ## Evidence
 1. **Night orders are loss-making after full night-store overhead.** Contribution margin is **₹-24.36 per night order**, versus **₹94.88 per day order**. The night pool generated ₹-714,893 total contribution across 29,343 orders after rider, packaging and ₹2,060,800 of store-night costs. That fixed cost includes all night-enabled store-nights, including nights with zero orders.
-2. **Free delivery raises frequency, not conversion or basket size.** Free-delivery users placed 0.747 night orders per assigned user versus 0.650 for control (**+14.9%**; p=1.7e-10). Night conversion was 21.53% vs 21.18% (not significant); night AOV was ₹475.54 vs ₹474.54 (p=0.707).
+2. **Free delivery raises frequency, not conversion or basket size.** Free-delivery users placed 0.747 night orders per assigned user versus 0.650 for control (**+14.9%**; p=1.7e-10). Night conversion was 21.53% vs 21.18% (not significant); night AOV was ₹474.34 for control versus ₹473.89 for free delivery (difference: -₹0.45; 95% CI: [-₹6.45, ₹5.56]; p=0.8845).
 3. **The uplift fades while unit economics deteriorate.** Weekly order/user lift moved from **36.6% in week 1** to **-0.0% in week 8**. With city-allocated fixed costs, night contribution per assigned user was ₹-23.26 for free delivery versus ₹-10.73 for control. Hyderabad is the weakest city at **₹-54.67 per night order**.
 
 ## Recommended action

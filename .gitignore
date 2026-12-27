@@ -1,0 +1,19 @@
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# IDE
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Extracted raw dataset
+data/raw/
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db

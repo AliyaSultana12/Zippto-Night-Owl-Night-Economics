@@ -1,0 +1,4 @@
+## AI judgment
+- **Where AI helped:** generated a first-pass data-quality checklist, suggested the order-level versus user-level experiment distinction, and drafted SQL/report structure.
+- **How it was checked:** all final counts and metrics were recomputed from the supplied CSVs with deterministic Python; duplicate counts were checked both by exact-row equality and by `order_id`; UTC conversion was tested before deriving hour; totals were reconciled across delivered/refund/cancel/test statuses; fixed costs were reconciled to 16 enabled stores × 56 nights × ₹2,300.
+- **One place AI was wrong:** the first-pass duplicate idea treated only byte-identical rows as duplicates. That would remove just 1,133 extra rows. Comparing `order_id` revealed 3,702 duplicate rows, many with equivalent timestamps represented once in UTC and once in IST and with city spelling/case differences. The final dedupe key is `order_id`, not full-row equality.

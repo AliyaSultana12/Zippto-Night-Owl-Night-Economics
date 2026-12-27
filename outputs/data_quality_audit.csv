@@ -1,0 +1,9 @@
+issue_or_stage,raw_rows_or_count,after_cleaning,fix_or_definition
+Raw order rows,340249,340249,Starting source rows
+Duplicate order rows removed,3702,336547,"Deduplicated by order_id; kept app/IST copy where available. Only 1,133 duplicate extras were byte-identical."
+City spellings/whitespace normalized,102359,4 canonical cities,"Mapped Bombay/Mumbai, Bangalore/BLR/Bengaluru, Gurgaon/Gurugram, Hyd/Hyderabad; trimmed whitespace and normalized case."
+UTC-stamped timestamps,102224,0,...
+Test rows removed,917,0,Removed is_test=True (917 raw rows; 900 unique order IDs after deduplication).
+Refund rows,10128,10005,Kept separate as negative refund events; deduplicated by order_id and linked via base order_id.
+Cancelled rows,8793,8661,Excluded from delivered-order analysis; counts shown after deduplication.
+Delivered rows,321328,316981,After deduplication and test exclusion; retained delivered orders only.
